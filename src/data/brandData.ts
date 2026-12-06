@@ -1,3 +1,5 @@
+import heroRoseImg from '../assets/images/hero_cgi_3d_rose_1796570150547.jpg';
+
 export interface HeroLook {
   id: string;
   indexLabel: string;
@@ -67,7 +69,7 @@ export const HERO_LOOKS: HeroLook[] = [
     lookName: 'Rose Quartz Metallic',
     headline: 'Sculpted',
     italicWord: 'Radiance.',
-    image: '/src/assets/images/hero_cgi_3d_rose_1796570150547.jpg',
+    image: heroRoseImg,
     alt: '3D CGI beauty render with rose-gold metallic eyeshadow, sharp winged eyeliner, sculpted pink blush, and lacquered rose lips on a vibrant pink-white gradient',
     featuredProductId: 'prod-lip-veil',
     featuredShadeIndex: 0,
