@@ -93,6 +93,9 @@ export const HeroShowcase: React.FC<HeroShowcaseProps> = ({ onShopLook }) => {
                 src={look.image}
                 alt={look.alt}
                 referrerPolicy="no-referrer"
+                loading={index === 0 ? 'eager' : 'lazy'}
+                decoding="async"
+                fetchPriority={index === 0 ? 'high' : 'low'}
                 onError={() =>
                   setFailedImages((prev) => ({ ...prev, [look.id]: true }))
                 }

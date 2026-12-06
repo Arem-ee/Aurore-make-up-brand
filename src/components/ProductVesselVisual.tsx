@@ -20,6 +20,8 @@ export const ProductVesselVisual: React.FC<ProductVesselVisualProps> = ({
           src={image}
           alt={productName}
           referrerPolicy="no-referrer"
+          loading="lazy"
+          decoding="async"
           onError={() => setHasError(true)}
           className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
         />

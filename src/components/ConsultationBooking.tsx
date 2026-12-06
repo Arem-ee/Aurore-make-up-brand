@@ -102,6 +102,8 @@ export const ConsultationBooking: React.FC = () => {
                 src={ATELIER_IMAGE}
                 alt="AURORE botanical serum, brushed brass lipstick, and ceramic compact on travertine stone"
                 referrerPolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
                 onError={() => setImageError(true)}
                 className="w-full h-full object-cover"
               />
